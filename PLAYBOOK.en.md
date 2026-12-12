@@ -33,7 +33,7 @@ python3 -m http.server 8091 --bind 127.0.0.1
 
 ## 3 · 🤖 Prompt for the agent
 
->
+> Compare these announcements for the same Saturday. Official listing at 1 p.m. Brasília time (UTC−3), /oficina. Invitation at 16:00 UTC, /oficina. Reminder at noon Brasília time, /turma-antiga. List the time and address discrepancies and their corrections. Preserve valid equivalences. Do not send any messages.
 
 ## 4 · ⚙️ Acceptance test
 

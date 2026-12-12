@@ -33,7 +33,7 @@ python3 -m http.server 8091 --bind 127.0.0.1
 
 ## 3 · 🤖 Pedido para o agente
 
->
+> Compare estes avisos do mesmo sábado. Referência oficial às 13h de Brasília (UTC−3), /oficina. Convite às 16h UTC, /oficina. Lembrete às 12h de Brasília, /turma-antiga. Liste os conflitos de horário e endereço, com as correções. Preserve equivalências legítimas. Não envie mensagens.
 
 ## 4 · ⚙️ Teste de aceitação
 
