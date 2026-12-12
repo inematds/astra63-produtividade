@@ -1,0 +1,5 @@
+O convite internacional está correto: 16h UTC equivale a 13h em Brasília, e o caminho `/oficina` coincide com o oficial.
+
+O lembrete tem duas divergências:
+- **Horário:** corrigir 12h para 13h (Brasília).
+- **Caminho:** substituir `/turma-antiga` por `/oficina`.
