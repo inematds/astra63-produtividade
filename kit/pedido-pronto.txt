@@ -1,0 +1,52 @@
+PEDIDO ENVIADO (13/12/2026, GPT-6.3 Astra pelo Codex, esforço médio, uma vez; as respostas foram dadas todas juntas)
+
+Quero conferir se os meus avisos sobre o mesmo evento dizem a mesma coisa. Não envie, não publique e não altere nada: só aponte.
+
+1. Peça primeiro o texto do aviso oficial, com dia, hora, cidade ou fuso e link. Espere a minha resposta.
+2. Depois peça os outros avisos, um por um. Lembre-me de tirar nomes e telefones.
+3. Se algum aviso não disser o fuso, pergunte. Não adivinhe.
+4. Converta todos os horários para o do aviso oficial e mostre a conta. Confira também se o dia mudou.
+5. Faça uma tabela com: aviso, trecho dele, trecho do oficial, o que está errado e a menor correção.
+6. Faça uma segunda lista com o que parece diferente mas está certo, como 16h UTC e 13h de Brasília, e explique por quê.
+7. Termine dizendo o que você não conseguiu conferir, como se o link abre a página certa.
+Escreva em linguagem simples.
+
+Minhas respostas, todas de uma vez:
+Aviso oficial: "Oficina de sábado, 13h, horário de Brasília. Link: /oficina"
+Aviso 2, convite internacional: "Oficina, mesmo sábado, 16h UTC. Link: /oficina"
+Aviso 3, lembrete: "Oficina, mesmo sábado, 12h, horário de Brasília. Link: /turma-antiga"
+
+RESPOSTA, SEM EDIÇÃO
+
+## 1. Conferência dos horários
+
+O aviso oficial é a referência: **sábado, às 13h, horário de Brasília (UTC−3).**
+
+- **Oficial:** 13h de Brasília = 13h.
+- **Aviso 2:** 16h UTC − 3h = 13h de Brasília. ✅
+- **Aviso 3:** 12h de Brasília = 12h, uma hora antes do oficial. ❌
+
+Nenhuma conversão mudou o dia da semana. Todos continuam no sábado.
+
+## 2. Tabela de divergências
+
+| Aviso | Trecho dele | Trecho do oficial | O que está errado | Menor correção |
+|---|---|---|---|---|
+| 2 — Convite internacional | 16h UTC | 13h, horário de Brasília | Nada | Nenhuma |
+| 3 — Lembrete | 12h, horário de Brasília | 13h, horário de Brasília | Uma hora antes | Trocar 12h por 13h |
+| 3 — Lembrete | `/turma-antiga` | `/oficina` | Link diferente do oficial | Trocar por `/oficina` |
+
+## 3. Parece diferente, mas está certo
+
+- **16h UTC e 13h de Brasília:** representam o mesmo horário, pois Brasília está três horas atrás do UTC.
+- **“Mesmo sábado” e “sábado”:** indicam o mesmo dia, considerando a referência ao evento oficial.
+
+## 4. O que não consegui conferir
+
+- Se o link `/oficina` abre a página correta.
+- Se `/turma-antiga` redireciona para a mesma página.
+- A data exata do evento, pois não foram informados dia do mês, mês e ano.
+
+**Resultado:** o aviso 2 está de acordo com o oficial. O aviso 3 precisa de duas correções, no horário e no link.
+
+Nada foi enviado, publicado ou alterado.

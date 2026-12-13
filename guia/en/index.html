@@ -1,6 +1,16 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>GPT-6.3 Astra · Which time is correct? | INEMA</title><meta name="description" content="Keep your class from showing up at the wrong time or using the link from a previous class. Check the announcements in your browser or paste the request into Astra."><meta property="og:image" content="https://inematds.github.io/astra63-produtividade/guia/assets/banner-en.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/astra63-produtividade/guia/"><link rel="alternate" hreflang="en" href="https://inematds.github.io/astra63-produtividade/guia/en/"><link rel="alternate" hreflang="es" href="https://inematds.github.io/astra63-produtividade/guia/es/">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which time is right? Find the notice with the wrong time before you send it</title>
+<meta name="description" content="The invite says one time. The reminder says another. Now the class is confused. See how GPT-6.3 Astra did in the test and copy the prompt that checks the time and link in your notices. Free at inema.club.">
+<meta property="og:title" content="Three notices for the same class. One has the wrong time.">
+<meta property="og:description" content="Try to spot the mistake and copy the prompt that checks your notices. Free at inema.club.">
+<meta property="og:image" content="https://inematds.github.io/astra63-produtividade/guia/assets/banner-en.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/astra63-produtividade/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/astra63-produtividade/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/astra63-produtividade/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -261,45 +271,405 @@
     .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
   }
 
-#verificar{scroll-margin-top:85px}
-#verificar .verificador-campo{display:flex;flex-wrap:wrap;align-items:stretch;gap:12px;margin:8px 0 12px}
-#verificar label{font-weight:600}
-#verificar input{flex:1 1 240px;min-width:0;width:100%;box-sizing:border-box;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--txt);font:inherit}
-#verificar input:focus-visible{outline:2px solid var(--amb);outline-offset:2px}
-#verificar .btn{cursor:pointer}
-#resultado-verificador{margin-top:16px;overflow-wrap:anywhere}
-#resultado-verificador:empty,#resultado-verificador strong:empty,#resultado-verificador p:empty{display:none}
-#resultado-verificador p{white-space:pre-wrap;margin:6px 0 0}
+  /* cenas (novo-guia.py): base comum; o desenho de cada cena vem do <style> do corpo */
+  .scan [data-at]{opacity:.16;transition:opacity .3s,transform .3s,background .3s,border-color .3s}
+  .scan [data-at].on{opacity:1}
+  .scan .ctl>span{min-width:0}.scan .ctl button{flex:none;min-height:32px}
+  .q-img{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .q-img img{display:block;width:100%;height:100%;object-fit:cover}
+  .cta .btn{text-align:center}.tresv span{color:var(--mut)}.fonte{font-size:.93rem}
 
-body{overflow-wrap:anywhere} .boxgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(254px,100%),1fr));gap:18px;margin:20px 0}.tile{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;min-width:0} .tile p,.tile h3{margin:10px 0}.full{width:100%;display:block;border-radius:16px;margin:20px 0}.exp{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:24px;margin:25px 0}.exp svg{width:100%;background:#16161e;border-radius:18px}.chart{font:800 24px Sora,system-ui;fill:white}.tab{width:100%;table-layout:fixed;border-collapse:collapse;margin:26px 0}.tab :is(th,td){padding:12px 6px;border-bottom:1px solid var(--line);text-align:left;white-space:normal}.topo button{color:var(--txt);font:inherit;background:none;border:0;cursor:pointer}.topo .wrap{flex-wrap:wrap}.hero .marcao .nm{font-size:clamp(24px,3vw,42px)}.serie{display:flex;gap:16px;flex-wrap:wrap}#pedidoTxt{white-space:pre-wrap;max-width:100%}@media(max-width:760px){.exp{grid-template-columns:1fr}.topo .wrap{gap:8px}.topo button{font-size:13px}.tab{font-size:14px}.hero .manchete .l{white-space:normal}} </style></head><body>
-<div class="topo"><div class="wrap"><span class="marca"><a class="logo" href="#top">Astra / 01</a> | <a class="inema" href="https://inema.club">INEMA.CLUB</a> - <a class="pro" href="https://inema.pro">PRO</a></span><nav class="menu"><a href="#passos">How it works</a><a href="#comecar">In practice</a></nav><span class="lang"><a href="../">PT</a><a class="on" href="../en/">EN</a><a href="../es/">ES</a></span><button id="tema">Light theme</button></div></div>
-<header class="hero" id="top"><div class="wrap"><div class="h-top"><h1><span class="marcao"><span class="nm">GPT-6.3 Astra</span> <span class="esp">Audit</span></span>
-<span class="manchete"><span class="l">Which time is correct?</span> <span class="l">13h · 16h · 12h</span> <span class="l"><em>Who catches it?</em></span></span></h1><p class="lead">Keep your class from showing up at the wrong time or using the link from a previous class. Check the announcements in your browser or paste the request into Astra.</p></div>
-<figure class="f2"><img src="../assets/banner-en.jpg" alt="GPT-6.3 Astra · Audit" width="1400" height="788"></figure>
-<div class="h-bot"><div class="cta"><a class="btn" href="../../kit/">Open the kit in Portuguese ↗</a><a class="btn ghost" href="#comecar">Copy the prompt and get started</a></div><ul class="fatos" id="pontos"><li>✓ Tool in Portuguese</li><li>✓ No sign-up required</li><li>✓ Verifiable example</li></ul></div>
-<figure class="f1"><img src="../assets/hero.jpg" alt="Which time is correct?"></figure></div></header><main><section id="resumo"><div class="wrap"><div class="kicker">In one sentence</div><h2>Which time is correct?</h2><p>Try an audit with GPT-6.3 Astra. In this fictional workshop, two different times refer to the same moment. The real error is in another document.</p></div></section>
+  .veredito.on{opacity:1}
+  .oficial{position:relative;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 16px 20px;overflow:hidden}
+  .oficial .of-t{font:800 1.15rem Sora,sans-serif;margin-bottom:10px}
+  .oficial p:not(.of-t){display:flex;gap:12px;align-items:baseline;padding:9px 0;border-top:1px solid var(--line)}
+  .oficial span{width:46px;color:var(--mut);font-size:.88rem}.oficial b{font:700 1.1rem "JetBrains Mono",monospace}
+  .oficial em{position:absolute;right:12px;top:14px;font:800 .85rem Sora,sans-serif;letter-spacing:.1em;color:var(--ok);border:3px solid var(--ok);border-radius:8px;padding:.3em .6em;transform:rotate(8deg) scale(1.7);opacity:0}
+  .oficial em.on{transform:rotate(8deg) scale(1);opacity:1}
+  .escada{display:grid;gap:6px}
+  .escada p{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+  .escada p:nth-child(2){margin-left:18px}.escada p:nth-child(3){margin-left:36px}.escada p:nth-child(4){margin-left:54px}
+  .escada b{font:800 1.5rem Sora,sans-serif;min-width:58px}.escada span{color:var(--mut);font-size:.88rem}
+  .escada p.cur{border-color:var(--amb)}.escada .chega.on{border-color:var(--ok)}.escada .chega.on b{color:var(--ok)}
+  .confronto .par{display:grid;gap:6px}
+  .confronto s,.confronto b{display:block;border-radius:10px;padding:10px 12px;font:700 1.1rem "JetBrains Mono",monospace;border:1px solid var(--line);background:var(--card)}
+  .confronto s{color:var(--bad);border-color:var(--bad);text-decoration-thickness:2px}
+  .confronto b{transform:translateX(-14px)}.confronto b.on{transform:none;color:var(--ok);border-color:var(--ok)}
+  .numero b{font-size:1.9rem}
+</style>
+</head>
+<body>
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="logo" href="#top">🕐 Which time is right?</a>
+    <span class="sep" aria-hidden="true">|</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Sections"><a href="#jeitos">The 3 notices</a><a href="#importantes">Questions</a><a href="#comecar">In practice</a><a href="#prova">Measured</a></nav>
+  <span class="lang" aria-label="Language"><a href="../">PT</a><a class="on" aria-current="true" href="./">EN</a><a href="../es/">ES</a></span>
+</div></div>
+
+<header class="hero" id="top"><div class="wrap">
+  <div class="h-top">
+    <h1>
+      <span class="marcao"><span class="nm">Which time is right?</span> <span class="esp">Check your reminders with Astra</span></span><span class="vh">: </span>
+      <span class="manchete"><span class="l">Three notices, one class.</span> <span class="l">One of them is wrong.</span> <span class="l"><em>Catch it before sending.</em></span></span>
+    </h1>
+    <p class="lead">A reminder with the wrong time or an old link can make people miss class. We gave GPT-6.3 Astra, OpenAI's AI, three reminders for a made-up workshop. See if you can spot the mistake, compare your answer with Astra's, and copy the prompt to check your own reminders.</p>
+  </div>
+  <figure class="f2"><img src="../assets/banner-en.jpg" alt="Which time is right? Find the wrong reminder before you hit send" width="1400" height="788"></figure>
+  <div class="h-bot">
+    <div class="cta">
+      <a class="btn" href="#comecar">Copy the prompt and get started</a>
+      <a class="btn ghost" href="../../kit/">Try to spot the mistake (in Portuguese)</a>
+    </div>
+    <ul class="fatos">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Free materials. No sign-up or coding required.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>The challenge opens in your browser. To check your own reminders, use the AI you already have, like ChatGPT or Claude.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>In our example, Astra caught both mistakes and left the correct reminder alone.</span></li>
+    </ul>
+  </div>
+  <figure class="f1"><img src="../assets/hero.jpg" alt="Three paper reminders hang next to a clock. One hangs crooked under a red light." width="1100" height="733"></figure>
+</div></header>
+
+<main>
+
+<section id="resumo"><div class="wrap"><div class="col">
+  <p class="kicker">In one sentence</p>
+  <p class="frase"><strong>You want to make sure the page, the invitation, and the reminder all say the same thing before you hit send.</strong> This free resource shows how AI checks for mismatches and gives you three things:</p>
+  <ul class="tres-j">
+    <li><b>the three-announcement challenge</b>: mark what’s wrong and see the explanation;</li>
+    <li><b>Astra’s response</b>: read exactly what Astra wrote;</li>
+    <li><b>the ready-to-use prompt</b>: have your AI check your announcements against the official announcement.</li>
+  </ul>
+  <p class="mut">This short example uses a fictional workshop. It shows you how to check for mismatches. AI can still make mistakes.</p>
+</div></div></section>
+
+<section id="quem"><div class="wrap">
+  <p class="kicker">Who it is for</p>
+  <h2>It’s for you if…</h2>
+  <div class="publicos">
+    <article class="pub"><img class="quem-img" src="../assets/quem-turma.jpg" alt="A teacher checks her phone before sending a message" loading="lazy" width="760" height="507">
+      <h3>You send updates to a class</h3>
+      <p>The time is on the page, in the group chat, and in the email. If even one is out of date, someone could show up at the wrong time.</p>
+      <p class="usa">Use <b>the ready-to-use prompt</b></p></article>
+    <article class="pub"><img class="quem-img" src="../assets/quem-evento.jpg" alt="An event organizer checks a sheet of paper on a clipboard" loading="lazy" width="760" height="507">
+      <h3>You plan an event with people in another country</h3>
+      <p>Each invite shows a different time, and they could all be right. You need to figure out which ones are right.</p>
+      <p class="usa">Use <b>the three announcements challenge</b></p></article>
+    <article class="pub"><img class="quem-img" src="../assets/quem-equipe.jpg" alt="A clinic receptionist sits in front of two appointment calendars" loading="lazy" width="760" height="507">
+      <h3>You send reminders every day</h3>
+      <p>You copy last week’s reminder, change the date, and forget to update the link. You only catch the mistake when someone complains.</p>
+      <p class="usa">Use <b>Astra’s response</b> as a template for checking the details</p></article>
+  </div>
+</div></section>
+
+<section id="passos"><div class="wrap">
+  <figure class="largo topo-sec"><img src="../assets/banner-grade-en.jpg" alt="Official notice, invitation, reminder, correct time, correct link, you approve" loading="lazy" width="1400" height="788"></figure>
+  <hr class="risco">
+  <p class="kicker">How it works</p>
+  <h2>How to check a notice in 4 steps</h2>
+  <p class="sub">The AI compares notices and flags differences. You make the fixes and send the notice.</p>
+  <div class="passos">
+    <article class="passo">
+      <header><span class="n">1</span><h3>Pick the official notice</h3></header>
+      <div class="quem"><span class="tag">You</span><p>Choose which notice is official. In this example, it’s the workshop page. The workshop is on Saturday at 1 p.m. Brasília time, and the link is /oficina.</p></div>
+      <p class="porque"><span>Why</span>Without an official notice, the AI can spot differences but can’t tell which notice is correct.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">2</span><h3>Put all times in the same time zone</h3></header>
+      <div class="quem"><span class="tag ia">The AI</span><p>Converts each time to the official notice’s time zone before comparing.</p></div>
+      <p class="porque"><span>Why</span>4 p.m. and 1 p.m. can be the same moment in different time zones. Changing a time that’s already correct would introduce an error.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">3</span><h3>Compare the time and link one at a time</h3></header>
+      <div class="quem"><span class="tag ia">The AI</span><p>Shows the relevant text from both notices and suggests the smallest fix.</p></div>
+      <p class="porque"><span>Why</span>With both excerpts in front of you, you can check the AI’s suggestion in seconds.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">4</span><h3>Fix and send</h3></header>
+      <div class="quem"><span class="tag">You</span><p>Read the list, fix any errors, and send the notice.</p></div>
+      <p class="porque"><span>Why</span>People may read the notice as soon as it goes out. You give it one last look before sending.</p>
+    </article>
+  </div>
+</div></section>
+
+<section id="jeitos"><div class="wrap">
+  <p class="kicker">The 3 notices</p>
+  <h2>One workshop, three notices</h2>
+  <p class="sub">The workshop is fictional. Want to try before you read the answer? <a href="../../kit/">Try the challenge</a>, then come back here.</p>
+  <div class="jeitos-l">
+
+    <article class="jeito-l">
+      <div class="scan" data-cena="5">
+        <div class="ctl"><span>What the official page says</span><button type="button" data-btn>Pausar</button></div>
+        <div class="oficial">
+          <p class="of-t">Saturday workshop</p>
+          <p data-at="1"><span>Time</span><b>13:00 Brasília time</b></p>
+          <p data-at="2"><span>Link</span><b>/oficina</b></p>
+          <em data-at="3">OFFICIAL</em>
+        </div>
+        <p class="veredito k" data-at="4">The other notices need to match this one.</p>
+      </div>
+      <div class="jl-txt">
+        <p class="num">Notice 1</p>
+        <h3>The official page</h3>
+        <p class="bom">Use it to check the other two.</p>
+        <p>It says Saturday at 13:00 Brasília time. The button takes you to /oficina, which is the last part of the page address. You decided this page has the correct details.</p>
+        <p class="analogia"><b>Like in everyday life:</b> Think of a birth certificate on file at the county clerk’s office. If a copy says something different, the copy is wrong.</p>
+        <ul class="chips"><li>13:00 Brasília time</li><li>/oficina</li><li>use it as the reference</li></ul>
+      </div>
+    </article>
+
+    <article class="jeito-l">
+      <div class="scan" data-cena="7">
+        <div class="ctl"><span>From 16:00 to 13:00</span><button type="button" data-btn>Pausar</button></div>
+        <div class="escada">
+          <p data-at="1"><b>16:00</b><span>on the invitation, in Coordinated Universal Time (UTC)</span></p>
+          <p data-at="2"><b>15:00</b><span>one hour earlier</span></p>
+          <p data-at="3"><b>14:00</b><span>two hours earlier</span></p>
+          <p data-at="4" class="chega"><b>13:00</b><span>three hours earlier in Brasília</span></p>
+        </div>
+        <p class="veredito k" data-at="6">✓ It’s the same time. Leave it as is.</p>
+      </div>
+      <div class="jl-txt">
+        <p class="num">Notice 2</p>
+        <h3>The international invitation</h3>
+        <p class="bom">The time looks different and is correct.</p>
+        <p>The invitation says 16:00 UTC. UTC is a time standard people can use when they’re in different countries. Brasília is three hours behind UTC. That means 16:00 UTC and 13:00 Brasília time are the same moment. The link is correct too.</p>
+        <p class="analogia"><b>Like in everyday life:</b> A recipe can say “half a kilo” or “500 grams.” Both mean the same amount.</p>
+        <ul class="chips"><li>16:00 UTC</li><li>/oficina</li><li>leave it as is</li></ul>
+      </div>
+    </article>
+
+    <article class="jeito-l">
+      <div class="scan" data-cena="8">
+        <div class="ctl"><span>Reminder vs. official page</span><button type="button" data-btn>Pausar</button></div>
+        <div class="confronto">
+          <p class="lbl">Time</p>
+          <p class="par"><s data-at="1">12:00 Brasília time</s><b data-at="3">13:00 Brasília time</b></p>
+          <p class="lbl">Link</p>
+          <p class="par"><s data-at="4">/turma-antiga</s><b data-at="6">/oficina</b></p>
+        </div>
+        <p class="veredito s" data-at="7">✗ Two errors in one reminder.</p>
+      </div>
+      <div class="jl-txt">
+        <p class="num">Notice 3</p>
+        <h3>The reminder</h3>
+        <p class="bom">This one would send people to the wrong place at the wrong time.</p>
+        <p>It says 12:00 Brasília time, one hour before the workshop. The button takes you to /turma-antiga, the page for another group. The reminder already uses Brasília time. Both the time and the link need to change.</p>
+        <p class="analogia"><b>Like in everyday life:</b> You reuse last year’s birthday invitation, write in the new date, and forget the old address at the bottom.</p>
+        <ul class="chips"><li>12:00 changes to 13:00</li><li>/turma-antiga changes to /oficina</li></ul>
+      </div>
+    </article>
+  </div>
+
+  <div class="tabela-wrap">
+  <table class="tabela">
+    <thead><tr><th></th><th>Official page</th><th>Invitation</th><th>Reminder</th></tr></thead>
+    <tbody>
+      <tr><th>Time shown</th><td>13:00 Brasília time</td><td>16:00 UTC</td><td>12:00 Brasília time</td></tr>
+      <tr><th>Time in Brasília</th><td>13:00</td><td>13:00 ✓</td><td>12:00 ✗</td></tr>
+      <tr><th>Link</th><td>/oficina</td><td>/oficina ✓</td><td>/turma-antiga ✗</td></tr>
+      <tr><th>What to do</th><td>use it as the reference</td><td>leave it as is</td><td>fix the time and link</td></tr>
+    </tbody>
+  </table>
+  </div>
+</div></section>
+
+<section id="importantes"><div class="wrap">
+  <p class="kicker">Important questions</p>
+  <h2>Two questions before you trust the AI’s review</h2>
+
+  <div class="questao">
+  <h3 class="q-tit"><span>1</span>What if the AI "fixes" something that was already right?</h3>
+  <p class="sub">That’s the biggest risk. Changing 16:00 on the invitation to 13:00 UTC would set the class for 10:00 Brasília time.</p>
+  <div class="duas">
+    <figure class="q-img"><img src="../assets/questao-fuso.jpg" alt="Two identical clocks showing different times, connected by a thread of light" loading="lazy" width="1000" height="667"></figure>
+    <div class="bloco">
+      <h3>How the prompt helps prevent this</h3>
+      <ul class="lista sim">
+        <li><div><strong>It tells the AI to convert times before comparing them.</strong><span>It shows the math so you can check it yourself.</span></div></li>
+        <li><div><strong>It asks the AI to list what’s correct.</strong><span>If two times match after conversion, they go on the list of correct details and stay off the error list.</span></div></li>
+        <li><div><strong>It tells the AI to leave sending and editing to you.</strong><span>The AI only reports what it finds. You decide what to change.</span></div></li>
+      </ul>
+    </div>
+  </div>
+  <p class="analogia"><b>Like in everyday life:</b> if you set your watch to your home time while traveling, you could miss your flight. First, check which time zone applies.</p>
+  </div>
+
+  <div class="questao">
+  <h3 class="q-tit"><span>2</span>Can I stop checking and leave it to the AI?</h3>
+  <p class="sub">This test alone isn’t enough. It covered one example with three short announcements and two responses.</p>
+  <div class="duas">
+    <figure class="q-img"><img src="../assets/questao-conferir.jpg" alt="A magnifying glass over three sheets of paper, one with a red dot" loading="lazy" width="1000" height="667"></figure>
+    <div class="bloco">
+      <h3>How to build confidence</h3>
+      <ul class="lista sim">
+        <li><div><strong>Put in a mistake on purpose.</strong><span>Change a link and see if the AI catches it. If it misses the mistake, adjust the prompt.</span></div></li>
+        <li><div><strong>Open the final link yourself.</strong><span>The AI compares the text. The prompt doesn’t ask it to open the link and check whether the page is live.</span></div></li>
+        <li><div><strong>Check the date too.</strong><span>A time zone conversion near midnight can change the date.</span></div></li>
+      </ul>
+    </div>
+  </div>
+  <p class="analogia"><b>Like in everyday life:</b> your phone’s autocorrect helps, but you still read the message before sending it to your boss.</p>
+  </div>
+</div></section>
+
+<section id="precisa"><div class="wrap">
+  <p class="kicker">Before you install</p>
+  <h2>What you need and what the kit doesn’t promise</h2>
+  <div class="duas">
+    <div class="bloco">
+      <h3>What you need</h3>
+      <ul class="lista sim">
+        <li><div><strong>A web browser for the challenge.</strong><span>It works on your phone. You don’t need an account or a key for a paid service.</span></div></li>
+        <li><div><strong>An AI chatbot for your notices.</strong><span>You can use ChatGPT, Claude, or another chatbot you already use.</span></div></li>
+        <li><div><strong>The text of each notice.</strong><span>Make sure you know which one is official. Remove names and phone numbers before you paste the text.</span></div></li>
+      </ul>
+    </div>
+    <div class="bloco">
+      <h3>What the kit doesn’t promise</h3>
+      <ul class="lista">
+        <li><div><strong>Reading your notices automatically.</strong><span>The challenge only shows our example. Include your own notices in the prompt.</span></div></li>
+        <li><div><strong>Sending or fixing messages.</strong><span>It points out the error. You take it from there.</span></div></li>
+        <li><div><strong>Getting it right every time.</strong><span>We tested one case. You might get a different result with another notice.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="comecar"><div class="wrap"><div class="col">
+  <p class="kicker">In practice</p>
+  <h2>Check your announcements today</h2>
+  <ol class="tres">
+    <li><p><a href="../../kit/">Open the challenge</a>, mark what’s wrong, and compare your answers with Astra’s. It takes a minute.</p></li>
+    <li><p>Open the AI you already use, paste the prompt below, and send it. It will ask for the official announcement first, then the others.</p></li>
+    <li><p>Read both excerpts for each flagged error and make the correction yourself. <strong>Click the final link before sending.</strong></p></li>
+  </ol>
+  <div class="pedido">
+    <div class="pedido-barra">
+      <p>The prompt is for the AI. Just copy it.</p>
+      <button class="btn" id="copiar" type="button"><span id="copiarTxt">Copy the prompt</span></button>
+    </div>
+<pre id="pedidoTxt">I want to check whether my announcements for the same event say the same thing. Don’t send, publish, or change anything. Just point out any issues.
+
+1. First, ask for the text of the official announcement, including the date, time, city or time zone, and link. Wait for my reply.
+2. Then ask for the other announcements, one at a time. Remind me to remove names and phone numbers.
+3. If an announcement leaves out the time zone, ask me. Don’t guess.
+4. Convert all times to the official announcement’s time zone and show how you worked them out. Check whether the date changes, too.
+5. Make a table with columns for the announcement, its excerpt, the excerpt from the official announcement, what’s wrong, and the smallest fix.
+6. Make a second list of details that look different but are correct, such as 16:00 UTC and 13:00 Brasília time. Explain why.
+7. Finish by saying what you couldn’t check, such as whether the link opens the right page.
+Use plain language.</pre>
+  </div>
+  <span class="vh" id="aviso" role="status" aria-live="polite"></span>
+  <div class="cartoes3">
+    <div class="bloco"><h3>Want to see how it works without installing anything?</h3><p class="mut"><a href="../../kit/">Try the challenge in your browser</a> (in Portuguese). Astra’s answer is on the same page.</p></div>
+    <div class="bloco"><h3>Where can I download it?</h3><p class="mut">There’s no installer. The challenge and answer are in the <a href="https://github.com/inematds/astra63-produtividade" target="_blank" rel="noopener">github.com/inematds/astra63-produtividade</a> repository.</p></div>
+    <div class="bloco"><h3>Are you technical?</h3><p class="mut">The commands and files are in the <a href="https://github.com/inematds/astra63-produtividade/blob/main/README.en.md" target="_blank" rel="noopener">README</a>. To build it from scratch, see the <a href="https://github.com/inematds/astra63-produtividade/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">playbook</a>.</p></div>
+  </div>
+</div></div></section>
+
 <!-- VIDEO: explicavideo astra63-produtividade -->
-<section id="quem"><div class="wrap"><div class="kicker">Who it's for</div><div class="boxgrid"><article class="tile"><h3>Class organizers</h3><p>Check the time sent to students.</p></article><article class="tile"><h3>Announcement writers</h3><p>See whether the button still leads to the old class.</p></article><article class="tile"><h3>Automation reviewers</h3><p>Find out whether the agent flags discrepancies that do not exist.</p></article></div></div></section>
-<section id="passos"><div class="wrap"><div class="kicker">How it works</div><img class="full" src="../assets/banner-grade-en.jpg" alt="Audit" loading="lazy"><div class="boxgrid"><article class="tile"><h3>01 · Make a prediction</h3><p>The official invitation confirms 1 p.m. Brasília time and the path /oficina. Compare every notice against it.</p></article><article class="tile"><h3>02 · See the result in the kit</h3><p>Check the fields that look wrong. Check your result before reading the explanation.</p></article><article class="tile"><h3>03 · Check the limit</h3><p>Normalize the time zones and preserve the date. Ask the agent to quote the two conflicting passages before suggesting a change.</p></article></div></div></section>
-<section id="cenarios"><div class="wrap"><div class="kicker">Two scenarios</div><article class="exp"><svg viewBox="0 0 400 160" role="img" aria-label="16:00 UTC"><text class="chart" x="30" y="60" style="font-size:18px">16:00 UTC</text><circle cx="336" cy="66" r="38" stroke="#56c4bd" fill="none" stroke-width="3"/><path class="hand" data-max="480" d="M336 66V35" stroke="#facc15" stroke-width="6"/></svg><div><h3>Set the reference</h3><p>The official invitation confirms 1 p.m. Brasília time and the path /oficina. Compare every notice against it.</p></div></article><article class="exp"><svg viewBox="0 0 400 160" role="img" aria-label="Noon Brasília time"><text class="chart" x="30" y="60" style="font-size:18px">Noon Brasília time</text><circle cx="336" cy="66" r="38" stroke="#56c4bd" fill="none" stroke-width="3"/><path class="hand" data-max="360" d="M336 66V35" stroke="#facc15" stroke-width="6"/></svg><div><h3>Check the destination</h3><p>The reminder moves the workshop an hour earlier and points to /turma-antiga. Fixing only the time still leaves the participant with the wrong link.</p></div></article><button class="btn ghost" id="pause">Pause</button><table class="tab"><thead><tr><th>Scenario</th><th>Result</th><th>Interpretation</th></tr></thead><tbody><tr><td>Invitation</td><td>16:00 UTC</td><td>Same moment</td></tr><tr><td>Reminder</td><td>Noon Brasília time</td><td>One hour earlier</td></tr></tbody></table></div></section>
-<section id="importantes"><div class="wrap"><div class="kicker">Key questions</div><h2>How do I avoid a false alarm?</h2><p>Normalize the time zones and preserve the date. Ask the agent to quote the two conflicting passages before suggesting a change.</p></div></section>
-<section id="precisa"><div class="wrap"><div class="kicker">Before installing</div><div class="boxgrid"><article class="tile"><h3>What you need</h3><p>An up-to-date browser. The example runs locally and requires no API key.</p></article><article class="tile"><h3>What the kit doesn't promise</h3><p>Results depend on the task and the inputs. The demo doesn't run the model live.</p></article></div></div></section>
-<section id="comecar"><div class="wrap"><div class="kicker">In practice</div><p>Check the fields that look wrong. Check your result before reading the explanation.</p><pre id="pedidoTxt">Compare these announcements for the same Saturday. Official listing at 1 p.m. Brasília time (UTC−3), /oficina. Invitation at 16:00 UTC, /oficina. Reminder at noon Brasília time, /turma-antiga. List the time and address discrepancies and their corrections. Preserve valid equivalences. Do not send any messages.</pre><button class="btn" id="copiar">Copy</button><div class="boxgrid"><article class="tile"><h3>Just want to understand it?</h3><p><a href="../../kit/">Open the kit in Portuguese</a></p></article><article class="tile"><h3>Where can I download it?</h3><p><a href="https://github.com/inematds/astra63-produtividade">Code and files ↗</a></p></article><article class="tile"><h3>Is it technical?</h3><p><a href="../../PLAYBOOK.en.md">Build from scratch</a></p></article></div></div></section>
-<section id="prova"><div class="wrap"><div class="kicker">Result · 12/12/2026</div><h2>Invitation · 16:00 UTC · Same moment</h2><p>Reminder · Noon Brasília time · One hour earlier</p><a href="../../kit/">Check the expected result ↗</a></div></section><section id="perguntas"><div class="wrap"><div class="kicker">Questions</div><details><summary>How do I reproduce it?</summary><p>Check the fields that look wrong. Check your result before reading the explanation.</p></details><details><summary>Data source</summary><p>Try an audit with GPT-6.3 Astra. In this fictional workshop, two different times refer to the same moment. The real error is in another document.</p><a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI · GPT-6.3 Astra</a></details></div></section>
-<section id="serie"><div class="wrap"><div class="kicker">Full series</div><div class="boxgrid"><article class="tile"><h3><a href="https://inematds.github.io/gpt-astra6.3-geral/guia/en/">00 · Comparison ↗</a></h3><p>What does accuracy cost?</p><details><summary>Prompt for the agent</summary><p>Compare four models on the same task. Report the benchmark, cost, unit, score difference, and one situation where your recommendation would change.</p></details></article><article class="tile"><h3><a href="https://inematds.github.io/astra63-produtividade/guia/en/">01 · Audit ↗</a></h3><p>Which time is correct?</p><details><summary>Prompt for the agent</summary><p>Compare these announcements for the same Saturday. Official listing at 1 p.m. Brasília time (UTC−3), /oficina. Invitation at 16:00 UTC, /oficina. Reminder at noon Brasília time, /turma-antiga. List the time and address discrepancies and their corrections. Preserve valid equivalences. Do not send any messages.</p></details></article><article class="tile"><h3><a href="https://inematds.github.io/astra63-criatividade/guia/en/">02 · Simulation ↗</a></h3><p>Where does the queue back up?</p><details><summary>Prompt for the agent</summary><p>Create a queue that runs for ten rounds with editable arrivals and capacity. Show the total completed and the queue length. Check that together they account for all arrivals.</p></details></article><article class="tile"><h3><a href="https://inematds.github.io/astra63-persistencia/guia/en/">03 · Persistence ↗</a></h3><p>What's the wait worth?</p><details><summary>Prompt for the agent</summary><p>Compare two runs with the same deadline and acceptance criterion. Record the time to the first valid result, any corrections, usage data where available, and remaining errors. Do not modify any services.</p></details></article><article class="tile"><h3><a href="https://inematds.github.io/astra63-inema-lab/guia/en/">04 · INEMA Experiment ↗</a></h3><p>What did the AI notice?</p><details><summary>Prompt for the agent</summary><p>Classify anonymized records using predefined categories. Return one category per ID. Do not read external files or run commands. Flag anything that needs confirmation.</p></details></article></div></div></section></main><footer><div class="wrap"><a href="#top">Back to the top</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI</a> · INEMA.CLUB / 2026</div></footer>
+
+
+
+<section id="prova"><div class="wrap">
+  <p class="kicker">Measured</p>
+  <h2>How Astra answered on December 12 and 13, 2026</h2>
+  <div class="numeros">
+    <div class="numero"><b>2 out of 2</b><span>errors found: the time and the link in the reminder.</span></div>
+    <div class="numero"><b>0</b><span>incorrect corrections. Astra left the invitation time at 16:00 UTC.</span></div>
+    <div class="numero"><b>3</b><span>notices in the example, all made up for the test.</span></div>
+    <div class="numero"><b>2</b><span>different prompts, each used once: the test prompt and the one you can copy here. Both found the same errors.</span></div>
+  </div>
+  <p class="sub fonte">Sources: <a href="https://github.com/inematds/astra63-produtividade/blob/main/kit/oficina.txt" target="_blank" rel="noopener">the response to the first prompt</a> and <a href="https://github.com/inematds/astra63-produtividade/blob/main/kit/pedido-pronto.txt" target="_blank" rel="noopener">the response to the prompt on this page</a>, both unedited (in Portuguese). All three notices were sent together in both prompts. For more on the model, see <a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener">OpenAI’s announcement</a>.</p>
+</div></section>
+
+<section id="perguntas"><div class="wrap"><div class="col">
+  <p class="kicker">Questions</p>
+  <h2>Questions before you start</h2>
+  <div class="faq">
+    <details><summary>Do I need to know how to code?</summary><p>No. The challenge opens in your browser. Just paste the prompt into your AI.</p></details>
+    <details><summary>Does it cost anything?</summary><p>The material is free. You can use the AI you already have to check your notices.</p></details>
+    <details><summary>Does it only work with GPT-6.3 Astra?</summary><p>The prompt is plain text, so you can use it with other AI tools. We only ran one test, using Astra and these three notices. When you try it with your AI, start by adding a mistake and see if it catches it.</p></details>
+    <details><summary>Can it check a price, address, or name?</summary><p>Use the same approach. Pick the official notice and compare each field. Add what you want to check to the prompt. We haven’t tested these cases.</p></details>
+    <details><summary>Can I paste notices that contain customer information?</summary><p>Remove names, phone numbers, and codes first. You only need the time and link to check those details.</p></details>
+  </div>
+</div></div></section>
+
+<section class="fecho"><div class="wrap">
+  <h2>What notice did you send this week without checking the link?</h2>
+  <p><a href="../../kit/">The challenge</a> is free, and there’s plenty more you can access for free online at <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>.</p>
+  <div class="cta"><a class="btn" href="#comecar">Copy the prompt and get started</a></div>
+  <p class="tresv"><span>In the same series:</span> <a href="https://inematds.github.io/gpt-astra6.3-geral/guia/en/">Comparison</a><a href="https://inematds.github.io/astra63-criatividade/guia/en/">Simulation</a><a href="https://inematds.github.io/astra63-persistencia/guia/en/">Persistence</a><a href="https://inematds.github.io/astra63-inema-lab/guia/en/">Test of 22 Failures</a></p>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <span>Which time is right? · an INEMA kit</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/astra63-produtividade" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="tema" id="tema" type="button">Light theme</button>
+</div></footer>
 <script>
-const T=document.getElementById('tema'),P=document.getElementById('pause'),C=document.getElementById('copiar')
-function theme(v){document.body.classList.toggle('light',v);T.textContent=v?'Dark theme':'Light theme';try{localStorage.setItem('astra-theme',v?'light':'dark')}catch{}}
-try{theme(localStorage.getItem('astra-theme')==='light')}catch{}
-T.onclick=()=>theme(!document.body.classList.contains('light'))
-C.onclick=async()=>{let t=document.getElementById('pedidoTxt');try{await navigator.clipboard.writeText(t.textContent);C.textContent='Copied'}catch{getSelection().selectAllChildren(t);C.textContent='Select and copy the text'}}
-let start=performance.now(),active=!matchMedia('(prefers-reduced-motion: reduce)').matches
-function draw(now){const x=active?Math.min(1,(now-start)%5000/2700):1
-document.querySelectorAll('.bar').forEach(n=>n.setAttribute('width',x*n.dataset.max))
-document.querySelectorAll('.hand').forEach(n=>n.setAttribute('transform','rotate('+x*n.dataset.max+' 336 66)'))
-document.querySelectorAll('.moving').forEach(n=>n.setAttribute('cx',35+x*295))
-document.querySelectorAll('svg').forEach(s=>{let ds=s.querySelectorAll('.dot');ds.forEach((n,j)=>n.style.opacity=ds.length===1?.1+.9*x:j<ds.length*x?1:.1)})
-if(active)requestAnimationFrame(draw)}
-P.onclick=()=>{active=!active;P.textContent=active?'Pause':'Replay';if(active){start=performance.now();requestAnimationFrame(draw)}}
-if(!active)P.textContent='Replay';draw(start)
-</script></body></html>
+var T={"temaClaro": "Light theme", "temaEscuro": "Dark theme", "copiado": "Copied", "avisoCopiado": "Prompt copied.", "selecione": "Select the text and copy", "pausar": "Pause", "repetir": "Replay"};
+(function(){
+  var K='astra63-produtividade-theme', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? T.temaEscuro : T.temaClaro; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent=T.copiado; av.textContent=T.avisoCopiado; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent=T.selecione; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);
+    }else{ falhou(); }
+  });
+})();
+
+/* Um loop rAF só, parado fora da tela; movimento reduzido = estado final parado. */
+(function(){
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches, FIM=3500;
+  var cenas=[].slice.call(document.querySelectorAll('[data-cena]')).map(function(el){
+    var n=+el.getAttribute('data-cena'),passo=+(el.getAttribute('data-ms')||700),btn=el.querySelector('[data-btn]');
+    var s={el:el,passo:passo,total:n*passo+FIM,t:0,vis:false,play:!reduz,btn:btn,its:[].slice.call(el.querySelectorAll('[data-at]'))};
+    btn.onclick=function(){if(s.t>=s.total-1){s.t=0;s.play=true}else s.play=!s.play;btn.textContent=s.play?T.pausar:T.repetir;kick()};
+    if(reduz){s.t=s.total-1;btn.textContent=T.repetir}
+    desenha(s);return s});
+  function desenha(s){var k=Math.floor(s.t/s.passo);s.its.forEach(function(e){var a=+e.getAttribute('data-at');e.classList.toggle('on',k>=a);e.classList.toggle('cur',k===a)})}
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){cenas.forEach(function(s){if(s.el===e.target)s.vis=e.isIntersecting})});kick()},{threshold:.2}):null;
+  cenas.forEach(function(s){if(io)io.observe(s.el);else s.vis=true});
+  var rodando=false,ult=0;
+  function kick(){if(!rodando&&cenas.some(function(s){return s.vis&&s.play})){rodando=true;ult=performance.now();requestAnimationFrame(loop)}}
+  function loop(now){var dt=Math.min(64,now-ult),algum=false;ult=now;cenas.forEach(function(s){if(!s.vis||!s.play)return;algum=true;s.t+=dt;if(s.t>=s.total){if(reduz){s.t=s.total-1;s.play=false;s.btn.textContent=T.repetir}else s.t=0}desenha(s)});if(algum)requestAnimationFrame(loop);else rodando=false}
+  kick();
+})();
+</script>
+</body>
+</html>

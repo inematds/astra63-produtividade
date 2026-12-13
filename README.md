@@ -1,4 +1,4 @@
-# Qual horário vale? · Confira seus avisos com IA
+# Qual horário vale? · Confira seus avisos com o GPT-6.3 Astra
 
 [![Qual horário vale? Ache o aviso errado antes de enviar](guia/assets/banner.jpg)](https://inematds.github.io/astra63-produtividade/guia/)
 
@@ -34,7 +34,7 @@ Escreva em linguagem simples.
 ## Limites
 
 - A oficina é fictícia, e foram só três avisos curtos.
-- O Astra respondeu uma vez. Não repetimos o teste nem medimos tempo.
+- O Astra respondeu uma vez a cada um de dois pedidos: o do teste e o pedido pronto acima. Não medimos tempo.
 - O pedido compara textos. Abrir o link e enviar a mensagem continuam com você.
 
 ---
@@ -54,7 +54,8 @@ Abra http://127.0.0.1:8091/kit/
 | Arquivo | O que é |
 |---|---|
 | `kit/index.html` | o desafio: três avisos, quatro campos para marcar e a explicação |
-| `kit/oficina.txt` | a resposta do GPT-6.3 Astra, sem edição |
+| `kit/oficina.txt` | a resposta do GPT-6.3 Astra ao primeiro pedido, sem edição |
+| `kit/pedido-pronto.txt` | o pedido pronto acima com os três avisos e a resposta, sem edição |
 | `guia/` | esta explicação em três idiomas |
 
 Teste: no desafio, marque só "Horário do lembrete" e "Link do lembrete" e clique em "Conferir". Esperado: "Acertou. Os dois erros estão no lembrete."
