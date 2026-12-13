@@ -6,11 +6,11 @@
 
 ## What it is
 
-A short example for anyone who sends notices about classes, events, or appointments and worries about getting the time or link wrong. It uses three notices for a fictional workshop, including the official page, an international invitation, and a reminder. Try to spot the mistakes in your browser, then compare your answer with what GPT-6.3 Astra, OpenAI’s AI, found in the same notices. Then copy the ready-to-use prompt to check your own notices. All you need for the challenge is a browser. To check your own notices, use the AI you already use.
+A short example for anyone who sends notices about classes, events, or appointments and worries about getting the time or link wrong. It uses three notices for a fictional workshop: the official page, an international invitation, and a reminder. Try to spot the mistakes in your browser, then compare your answer with what GPT-6.3 Astra, OpenAI’s AI, found in the same notices. Then copy the ready-to-use prompt to check your own notices. All you need for the challenge is a browser. To check your own notices, use the AI you already use.
 
 ## 📖 User guide
 
-Full guide **https://inematds.github.io/astra63-produtividade/guia/en/**
+Full guide: **https://inematds.github.io/astra63-produtividade/guia/en/**
 
 Try the challenge in your browser at https://inematds.github.io/astra63-produtividade/kit/
 
@@ -19,13 +19,13 @@ Try the challenge in your browser at https://inematds.github.io/astra63-produtiv
 ## Start by pasting this prompt into your AI
 
 ```text
-I want to check whether my announcements for the same event say the same thing. Don’t send, publish, or change anything. Just point out any issues.
+I want to check whether my notices for the same event say the same thing. Don’t send, publish, or change anything. Just point out any issues.
 
-1. First, ask for the text of the official announcement, including the date, time, city or time zone, and link. Wait for my reply.
-2. Then ask for the other announcements, one at a time. Remind me to remove names and phone numbers.
-3. If an announcement leaves out the time zone, ask me. Don’t guess.
-4. Convert all times to the official announcement’s time zone and show how you worked them out. Check whether the date changes, too.
-5. Make a table with columns for the announcement, its excerpt, the excerpt from the official announcement, what’s wrong, and the smallest fix.
+1. First, ask for the text of the official notice, including the date, time, city or time zone, and link. Wait for my reply.
+2. Then ask for the other notices, one at a time. Remind me to remove names and phone numbers.
+3. If a notice leaves out the time zone, ask me. Don’t guess.
+4. Convert all times to the official notice’s time zone and show how you worked them out. Check whether the date changes, too.
+5. Make a table with columns for the notice, its excerpt, the excerpt from the official notice, what’s wrong, and the smallest fix.
 6. Make a second list of details that look different but are correct, such as 16:00 UTC and 13:00 Brasília time. Explain why.
 7. Finish by saying what you couldn’t check, such as whether the link opens the right page.
 Use plain language.
