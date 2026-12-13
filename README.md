@@ -1,23 +1,70 @@
-# GPT-6.3 Astra · Qual horário vale?
+# Qual horário vale? · Confira seus avisos com IA
 
-[![Astra](guia/assets/banner.jpg)](https://inematds.github.io/astra63-produtividade/guia/)
+[![Qual horário vale? Ache o aviso errado antes de enviar](guia/assets/banner.jpg)](https://inematds.github.io/astra63-produtividade/guia/)
 
-[PT](README.md) · [EN](README.en.md) · [ES](README.es.md) · [Guia](https://inematds.github.io/astra63-produtividade/guia/) · [Construir do zero](PLAYBOOK.md) · [Abrir o kit em português](https://inematds.github.io/astra63-produtividade/kit/)
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-Evite que sua turma chegue na hora errada ou use o link da turma antiga. Confira os avisos no navegador ou cole o pedido no Astra.
+## O que é
 
-Experimente uma auditoria com o GPT-6.3 Astra. Na oficina fictícia, dois horários diferentes representam o mesmo instante. O erro verdadeiro está em outro documento.
+Um exemplo curto para quem manda avisos de aula, evento ou consulta e tem medo de errar a hora ou o link. São três avisos de uma oficina inventada: a página oficial, um convite internacional e um lembrete. Você tenta achar o que está errado no navegador e compara com a resposta que o GPT-6.3 Astra, a IA da OpenAI, deu para os mesmos avisos. Depois copia um pedido pronto para conferir os seus. Para o desafio, basta o navegador; para os seus avisos, a IA que você já usa.
 
-## O processo, do início ao fim
+## 📖 Guia de uso
 
-1. 🧠 Abra o exemplo no navegador · `kit/index.html`
-2. ⚙️ Confira o resultado esperado · Marque os campos que parecem errados. Confira o resultado antes de ler a explicação.
-3. 🤖 Compare com outra entrada · Compare estes avisos do mesmo sábado. Referência oficial às 13h de Brasília (UTC−3), /oficina. Convite às 16h UTC, /oficina. Lembrete às 12h de Brasília, /turma-antiga. Liste os conflitos de horário e endereço, com as correções. Preserve equivalências legítimas. Não envie mensagens.
+Guia completo: **https://inematds.github.io/astra63-produtividade/guia/**
+
+Fazer o desafio no navegador: https://inematds.github.io/astra63-produtividade/kit/
+
+<!-- VIDEO: astra63-produtividade -->
+
+## Comece colando este pedido na sua IA
+
+```text
+Quero conferir se os meus avisos sobre o mesmo evento dizem a mesma coisa. Não envie, não publique e não altere nada: só aponte.
+
+1. Peça primeiro o texto do aviso oficial, com dia, hora, cidade ou fuso e link. Espere a minha resposta.
+2. Depois peça os outros avisos, um por um. Lembre-me de tirar nomes e telefones.
+3. Se algum aviso não disser o fuso, pergunte. Não adivinhe.
+4. Converta todos os horários para o do aviso oficial e mostre a conta. Confira também se o dia mudou.
+5. Faça uma tabela com: aviso, trecho dele, trecho do oficial, o que está errado e a menor correção.
+6. Faça uma segunda lista com o que parece diferente mas está certo, como 16h UTC e 13h de Brasília, e explique por quê.
+7. Termine dizendo o que você não conseguiu conferir, como se o link abre a página certa.
+Escreva em linguagem simples.
+```
 
 ## Limites
 
-Normalize os fusos e preserve o dia. Peça ao agente para citar os dois trechos divergentes antes de sugerir a mudança.
+- A oficina é fictícia, e foram só três avisos curtos.
+- O Astra respondeu uma vez. Não repetimos o teste nem medimos tempo.
+- O pedido compara textos. Abrir o link e enviar a mensagem continuam com você.
 
-[OpenAI · GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)
+---
 
-<!-- VIDEO: astra63-produtividade -->
+## Instalação técnica
+
+Pré-requisitos: um navegador e, para rodar localmente, `git` e Python 3. Não usa chave de API.
+
+```sh
+git clone https://github.com/inematds/astra63-produtividade.git
+cd astra63-produtividade
+python3 -m http.server 8091 --bind 127.0.0.1
+```
+
+Abra http://127.0.0.1:8091/kit/
+
+| Arquivo | O que é |
+|---|---|
+| `kit/index.html` | o desafio: três avisos, quatro campos para marcar e a explicação |
+| `kit/oficina.txt` | a resposta do GPT-6.3 Astra, sem edição |
+| `guia/` | esta explicação em três idiomas |
+
+Teste: no desafio, marque só "Horário do lembrete" e "Link do lembrete" e clique em "Conferir". Esperado: "Acertou. Os dois erros estão no lembrete."
+
+## O processo, do início ao fim
+
+1. 🧠 Escrever os três avisos e decidir qual é o oficial · `kit/index.html`
+2. 🤖 Pedir a conferência ao Astra · resposta em `kit/oficina.txt`
+3. ⚙️ Conferir a marcação do leitor pela mesma conta de fuso · botão "Conferir"
+4. 🤖 Conferir os seus avisos com a sua IA · pedido acima
+5. 🧠 Ler os trechos, corrigir, abrir o link e só então enviar
+
+Construir do zero: [PLAYBOOK](PLAYBOOK.md) · Sobre o modelo: [anúncio da OpenAI](https://openai.com/index/introducing-gpt-6-3-astra/)
