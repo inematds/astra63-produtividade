@@ -37,6 +37,13 @@ Escreva em linguagem simples.
 - O Astra respondeu uma vez a cada um de dois pedidos: o do teste e o pedido pronto acima. Não medimos tempo.
 - O pedido compara textos. Abrir o link e enviar a mensagem continuam com você.
 
+## Quanto custa
+
+O guia, o desafio e o pedido pronto são grátis, sem cadastro. Para conferir os seus avisos, você usa a IA de conversa que já tem, e isso conta no limite do seu plano. O kit não cobra por uso. Se a sua IA for paga, confira o preço no site oficial.
+
+- **🧠 IA:** Compara os seus avisos com o oficial, converte os fusos e aponta a menor correção. Cada conversa gasta o limite do plano da IA que você usa.
+- **⚙️ Programa, sem IA:** O desafio dos três avisos roda no navegador e confere a sua marcação com uma conta simples, sem chamar IA.
+
 ## O que vem no kit
 
 Este kit serve para você treinar o olho com três avisos de exemplo e pedir à sua IA que compare os seus com o aviso oficial, antes de enviar. Para isso, você recebe:

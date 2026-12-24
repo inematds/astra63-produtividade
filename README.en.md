@@ -37,6 +37,13 @@ Use plain language.
 - Astra answered each of two prompts once, the test prompt and the ready-to-use prompt above. We didn’t measure response time.
 - The prompt compares text. You still need to open the link and send the message yourself.
 
+## How much it costs
+
+The guide, the challenge, and the ready-to-use prompt are free, with no sign-up. To check your notices, you use the AI chatbot you already have, and that counts toward your plan's limit. The kit doesn't charge for usage. If your AI is a paid one, check the price on the official website.
+
+- **🧠 AI:** Compares your notices against the official notice, converts the time zones, and points out the smallest fix. Each chat uses up the limit of the AI plan you're on.
+- **⚙️ Software, no AI:** The three-notice challenge runs in the browser and checks what you marked with simple math, without calling AI.
+
 ## What’s in the kit
 
 This kit helps you practice spotting mismatches in three sample notices and have your AI compare your own notices against the official notice before you hit send. Here’s what you get:

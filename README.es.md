@@ -37,6 +37,13 @@ Usa un lenguaje sencillo.
 - Astra respondió una vez a cada una de las dos instrucciones: la de la prueba y la que aparece arriba. No medimos el tiempo.
 - La instrucción compara textos. Abrir el enlace y enviar el mensaje sigue siendo tarea tuya.
 
+## Cuánto cuesta
+
+La guía, el reto y la instrucción lista para usar son gratis, sin registro. Para revisar tus avisos, usas el chat con IA que ya tienes, y eso cuenta en el límite de tu plan. El kit no cobra por uso. Si tu IA es de pago, revisa el precio en el sitio oficial.
+
+- **🧠 IA:** Compara tus avisos con el oficial, convierte las zonas horarias y señala la corrección más pequeña. Cada conversación consume el límite del plan de la IA que usas.
+- **⚙️ Programa, sin IA:** El reto de los tres avisos funciona en el navegador y revisa lo que marcaste con un cálculo simple, sin llamar a ninguna IA.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a practicar con tres avisos de ejemplo y a pedirle a tu IA que compare tus avisos con el aviso oficial antes de enviarlos. Para eso, recibes lo siguiente:
