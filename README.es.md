@@ -37,6 +37,21 @@ Usa un lenguaje sencillo.
 - Astra respondió una vez a cada una de las dos instrucciones: la de la prueba y la que aparece arriba. No medimos el tiempo.
 - La instrucción compara textos. Abrir el enlace y enviar el mensaje sigue siendo tarea tuya.
 
+## Qué incluye el kit
+
+Este kit te ayuda a practicar con tres avisos de ejemplo y a pedirle a tu IA que compare tus avisos con el aviso oficial antes de enviarlos. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[El reto de los tres avisos](kit/index.html)**: muestra tres avisos de un taller ficticio, revisa lo que marcaste, te da una pista si te equivocas por primera vez y explica la respuesta.
+- **[La instrucción lista para usar con tus avisos](kit/pedido-pronto.txt)**: le indica a tu IA que compare cada aviso con el aviso oficial, pase las horas a la misma zona horaria y señale la corrección más pequeña posible, sin enviar nada.
+
+**Qué más incluye**
+
+- **[Ejemplo de respuesta a la instrucción lista para usar](kit/pedido-pronto.txt)**: muestra la respuesta de Astra a la instrucción lista para usar: cómo convirtió las horas, la tabla de errores y lo que dejó sin revisar.
+- **[La respuesta de Astra al reto](kit/oficina.txt)**: incluye el texto breve tal como lo entregó Astra, donde confirma que la invitación es correcta y señala los dos errores del recordatorio.
+- **[Manual para crear el reto desde cero](PLAYBOOK.es.md)**: te enseña a recrear la página del reto con el código completo, una instrucción para tu IA y una prueba para comprobar que funciona.
+
 ---
 
 ## Instalación técnica

@@ -37,6 +37,21 @@ Escreva em linguagem simples.
 - O Astra respondeu uma vez a cada um de dois pedidos: o do teste e o pedido pronto acima. Não medimos tempo.
 - O pedido compara textos. Abrir o link e enviar a mensagem continuam com você.
 
+## O que vem no kit
+
+Este kit serve para você treinar o olho com três avisos de exemplo e pedir à sua IA que compare os seus com o aviso oficial, antes de enviar. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Desafio dos três avisos](kit/index.html)**: mostra três avisos de uma oficina inventada, confere o que você marcou, dá uma dica no primeiro erro e explica a resposta.
+- **[Pedido pronto para os seus avisos](kit/pedido-pronto.txt)**: orienta a sua IA a comparar cada aviso com o oficial, converter os fusos e apontar a menor correção, sem enviar nada.
+
+**O que vem junto**
+
+- **[Exemplo do pedido pronto respondido](kit/pedido-pronto.txt)**: mostra o que o Astra devolveu ao pedido pronto: a conta das horas, a tabela de erros e o que ele não conferiu.
+- **[Resposta do Astra ao desafio](kit/oficina.txt)**: traz, sem edição, o texto curto em que o Astra aprova o convite e aponta os dois erros do lembrete.
+- **[Manual para construir do zero](PLAYBOOK.md)**: ensina a refazer a página do desafio, com o código completo, um pedido para a sua IA e um teste para conferir.
+
 ---
 
 ## Instalação técnica

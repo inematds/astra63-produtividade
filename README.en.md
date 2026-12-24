@@ -37,6 +37,21 @@ Use plain language.
 - Astra answered each of two prompts once, the test prompt and the ready-to-use prompt above. We didn’t measure response time.
 - The prompt compares text. You still need to open the link and send the message yourself.
 
+## What’s in the kit
+
+This kit helps you practice spotting mismatches in three sample notices and have your AI compare your own notices against the official notice before you hit send. Here’s what you get:
+
+**What’s in the kit**
+
+- **[The three-notice challenge](kit/index.html)**: shows you three notices for a fictional workshop, checks what you marked, gives you a hint the first time you make a mistake, and explains the answer.
+- **[The ready-to-use prompt for your notices](kit/pedido-pronto.txt)**: asks your AI to compare each notice against the official notice, convert the times to the same time zone, and suggest the smallest fix without sending anything.
+
+**What else is included**
+
+- **[Sample response to the ready-to-use prompt](kit/pedido-pronto.txt)**: shows how Astra converted the times, which errors it listed in the table, and what it left unchecked.
+- **[Astra’s response to the challenge](kit/oficina.txt)**: shows exactly what Astra wrote when it confirmed the invitation was correct and flagged the two errors in the reminder.
+- **[Guide to building the challenge from scratch](PLAYBOOK.en.md)**: walks you through rebuilding the challenge page with the full code, a prompt for your AI, and a test to make sure it works.
+
 ---
 
 ## Setup
